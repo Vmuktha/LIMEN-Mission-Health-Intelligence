@@ -1,4 +1,11 @@
 # LIMEN
+
+<p align="center">
+  <a href="https://limen-astronomical-observatory-theta.vercel.app/">
+    <img src="https://img.shields.io/badge/Explore%20LIMEN-0B7285?style=for-the-badge" alt="Live Observatory"/>
+  </a>
+</p>
+
 ### Neuroadaptive Mission Readiness & Recovery Intelligence
 
 **Understanding how humans adapt, perform, and readapt across gravity transitions in spaceflight.**
