@@ -1,7 +1,7 @@
 # LIMEN
 
 <p align="center">
-  <a href="https://limen-astronomical-observatory-theta.vercel.app/">
+  <a href="https://limen-mission-health-intelligence-nine.vercel.app/">
     <img src="https://img.shields.io/badge/Explore%20LIMEN-0B7285?style=for-the-badge" alt="Live Observatory"/>
   </a>
 </p>
